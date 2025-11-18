@@ -1,0 +1,148 @@
+(ExpressProject "2"
+  (ProjectVersion "19981106")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\modele_a1_lib\1n4148.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bc807-25.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bc817-25.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c2v7.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c5v1.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c6v2.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c6v8.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c8v2.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\bzx84c10.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\irfr120npbf.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\mjd31cg.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\mjd32cg.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\mmbfj177lt1g.lib"
+        (Type "Schematic Library"))
+      (File ".\modele_a1_lib\mmbfj309lt1g.lib"
+        (Type "Schematic Library")))
+    (NoModify)
+    (File ".\gagiu.DSN"
+      (Type "Schematic Design")
+      (DisplayName ".\gagiu.DSN"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Outputs"
+    (File ".\gagiu-PSpiceFiles\SCHEMATIC1\SCHEMATIC1.net"
+      (Type "Report")
+      (DisplayName ".\gagiu-PSpiceFiles\SCHEMATIC1\SCHEMATIC1.net")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\gagiu-pspicefiles\schematic1\tran.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gagiu-pspicefiles\schematic1\tran.sim"
+        (DisplayName "SCHEMATIC1-tran")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\1n4148.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bc807-25.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bc817-25.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c2v7.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c5v1.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c6v2.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c6v8.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c8v2.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\bzx84c10.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\irfr120npbf.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\mjd31cg.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\mjd32cg.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\mmbfj177lt1g.lib"
+        (Type "Schematic Library"))
+      (File "C:\Users\Admin\Desktop\gagiu_p1\p1\modele_a1_lib\mmbfj309lt1g.lib"
+        (Type "Schematic Library")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (PartMRUSelector
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName
+         "C:\ORCAD\ORCAD_16.6_LITE\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (QBC817-25
+      (FullPartName "QBC817-25.Normal")
+      (LibraryName
+         "D:\DOCUMENTE\UPB\AN III\SEMESTRUL 1\P1\V_REG_ALEX\LIB_MODELEPSPICE_ANEXA_1_A (1)\MODELE_A1_LIB\BC817-25.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Users\Admin\Documents\FACULTATE\gagiu_p1\p1\gagiu.DSN")
+      (Path "Design Resources"
+         "C:\Users\Admin\Documents\FACULTATE\gagiu_p1\p1\gagiu.DSN" "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Path "Outputs")
+      (Path "PSpice Resources")
+      (Path "PSpice Resources" "Model Libraries")
+      (Path "PSpice Resources" "Simulation Profiles")
+      (Select "Design Resources"
+         "C:\Users\Admin\Documents\FACULTATE\gagiu_p1\p1\gagiu.DSN" "SCHEMATIC1"
+         "PAGE1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 1 1 -10 120 -8 -31 0 200 0 413"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 78 1178 78 354")
+        (Scroll "-420 -4")
+        (Zoom "64")
+        (Occurrence "/"))
+      (Path "C:\USERS\ADMIN\DOCUMENTS\FACULTATE\GAGIU_P1\P1\GAGIU.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))
+    (Doc
+      (Type "TextFile")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 136 0 39"))
+      (Path
+         "C:\Users\Admin\Documents\FACULTATE\gagiu_p1\p1\gagiu-PSpiceFiles\SCHEMATIC1\SCHEMATIC1.net")
+      (Scroll "0")))
+  (MPSSessionName "Admin"))

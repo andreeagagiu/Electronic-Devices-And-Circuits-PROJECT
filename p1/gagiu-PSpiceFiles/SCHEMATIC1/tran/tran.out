@@ -1,0 +1,254 @@
+
+**** 01/07/24 23:07:01 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ C:\Users\Admin\Desktop\gagiu_p1\p1\gagiu-pspicefiles\schematic1\tran.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "tran.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../modele_a1_lib/1n4148.lib" 
+.LIB "../../../modele_a1_lib/bc807-25.lib" 
+.LIB "../../../modele_a1_lib/bc817-25.lib" 
+.LIB "../../../modele_a1_lib/bc846b.lib" 
+.LIB "../../../modele_a1_lib/bc856b.lib" 
+.LIB "../../../modele_a1_lib/bzx84c2v7.lib" 
+.LIB "../../../modele_a1_lib/bzx84c5v1.lib" 
+.LIB "../../../modele_a1_lib/bzx84c5v6.lib" 
+.LIB "../../../modele_a1_lib/bzx84c6v2.lib" 
+.LIB "../../../modele_a1_lib/bzx84c6v8.lib" 
+.LIB "../../../modele_a1_lib/bzx84c8v2.lib" 
+.LIB "../../../modele_a1_lib/bzx84c10.lib" 
+.LIB "../../../modele_a1_lib/irfr120npbf.lib" 
+.LIB "../../../modele_a1_lib/mjd31cg.lib" 
+.LIB "../../../modele_a1_lib/mjd32cg.lib" 
+.LIB "../../../modele_a1_lib/mmbfj177lt1g.lib" 
+.LIB "../../../modele_a1_lib/mmbfj309lt1g.lib" 
+* From [PSPICE NETLIST] section of C:\Users\Admin\AppData\Roaming\SPB_16.6\cdssetup\OrCAD_PSpice/16.6.0/PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 500m 0 1u 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source GAGIU
+R_R4         N246956 N246912  2.2k TC=0,0 
+R_R7         N247084 N248586  22 TC=0,0 
+X_Rp1         N248080 N248080 N248770 POT PARAMS: SET=0.004 VALUE=500k
+Q_Q10         N247084 N247020 N248770 QBC856B 
+R_R6         N247084 N248234  51 TC=0,0 
+R_R8         N247084 N247020  680 TC=0,0 
+C_C3         N247016 N248142  1n  TC=0,0 
+Q_Q2         N248456 N248080 N247836 QBC817-25 
+C_C2         0 N248080  100n  TC=0,0 
+D_D1         N246988 N247016 Dbreak 
+Q_Q11         N246912 N246988 N248770 QBC846B 
+Q_Q3         N248142 N248456 N248460 QBC856B 
+V_V2         0 N247084 10
+R_R2         N248466 N246912  100 TC=0,0 
+Q_Q6         N246956 N246956 N246870 QBC846B 
+V_V1         N246912 0 10
+C_C1         0 N248080  100n  TC=0,0 
+R_R9         N246988 N246912  5.6k TC=0,0 
+Q_Q7         N246870 N246870 N247084 QBC846B 
+Q_Q1         N248142 N248674 N247836 QBC817-25 
+Q_Q8         N247016 N248142 N246912 QBC856B 
+R_R1         N248460 N246912  100 TC=0,0 
+R_R5         N248770 N248674  10k TC=0,0 
+Q_Q9         N247016 N246956 N248586 QBC846B 
+D_D2         N247016 N247020 Dbreak 
+R_R3         N248674 0  1k TC=0,0 
+Q_Q5         N247836 N246956 N248234 QBC846B 
+Q_Q4         N248456 N248456 N248466 QBC856B 
+X_Rp6         N248770 N248770 N251697 POT PARAMS: SET=0.012 VALUE=500k
+C_C6         0 N251697  6.8n  TC=0,0 
+C_C7         0 N251707  6.8n  TC=0,0 
+X_Rp7         N251697 N251697 N251707 POT PARAMS: SET=0.03 VALUE=500k
+Q_Q16         N246912 N251707 N251820 QBC846B 
+Q_Q17         N247084 N251707 N251820 QBC856B 
+R_R14         N327496 N257943  100 TC=0,0 
+Q_Q12         N246912 N248770 N292439 QBC846B 
+Q_Q13         N247084 N248770 N292439 QBC856B 
+R_R10         N327219 N257556  100 TC=0,0 
+X_Rp2         0 N257556 N292439 POT PARAMS: SET=0.9 VALUE=2k
+X_Rp8         0 N257943 N251820 POT PARAMS: SET=0.3 VALUE=2k
+C_C5         0 N260228  6.8n  TC=0,0 
+C_C4         0 N260206  6.8n  TC=0,0 
+Q_Q15         N247084 N260228 N260188 QBC856B 
+Q_Q14         N246912 N260228 N260188 QBC846B 
+X_Rp5         0 N260346 N260188 POT PARAMS: SET=0.7 VALUE=2k
+X_Rp3         N248770 N248770 N260206 POT PARAMS: SET=0.004 VALUE=500k
+X_Rp4         N260206 N260206 N260228 POT PARAMS: SET=0.012 VALUE=500k
+R_R12         N327365 N260346  100 TC=0,0 
+R_R11         0 N327219  100 TC=0,0 
+R_R13         0 N327365  100 TC=0,0 
+R_R15         0 N327496  100 TC=0,0 
+
+**** RESUMING tran.cir ****
+.END
+
+**** 01/07/24 23:07:01 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ C:\Users\Admin\Desktop\gagiu_p1\p1\gagiu-pspicefiles\schematic1\tran.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               Dbreak          
+          IS   10.000000E-15 
+          RS     .1          
+         CJO  100.000000E-15 
+
+
+**** 01/07/24 23:07:01 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ C:\Users\Admin\Desktop\gagiu_p1\p1\gagiu-pspicefiles\schematic1\tran.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC817-25       QBC846B         QBC856B         
+               NPN             NPN             PNP             
+       LEVEL    1               1               1            
+          IS   91.980000E-15   18.220000E-15   20.140000E-15 
+          BF  338.8           324.4           315.3          
+          NF    1.003            .9932           .9974       
+         VAF  107.9            82              39.15         
+         IKF     .4913           .109            .079        
+         ISE  446.800000E-18  289.400000E-18    6.578000E-15 
+          NE    1.65            1.4             1.45         
+          BR   29.48            8.29            8.68         
+          NR    1.002            .9931           .9952       
+         VAR   25              17.9             9.5          
+         IKR     .193            .09             .09         
+         ISC    5.109000E-15    9.982000E-12   16.330000E-15 
+          NC    1.071           1.763           1.15         
+         ISS    0               0               0            
+          RB    1              10              10            
+         RBM    1               5               5.000000E-06 
+         IRB    1.000000E+03    5.000000E-06    5.000000E-06 
+          RE     .2126           .649            .663        
+          RC     .143            .7014           .718        
+         CJE   38.250000E-12   12.440000E-12   11.350000E-12 
+         VJE     .7004           .7579           .7071       
+         MJE     .364            .3656           .3808       
+         CJC   12.700000E-12    3.347000E-12    6.395000E-12 
+         VJC     .4431           .5463           .4951       
+         MJC     .3983           .391            .44         
+        XCJC     .4555           .6193           .6288       
+         CJS    0               0               0            
+         VJS     .75             .75             .75         
+         MJS     .333            .333            .333        
+          FC     .905            .979            .9059       
+          TF  522.900000E-12  490.800000E-12  654.600000E-12 
+         XTF  219.7             9.51            5.387        
+         VTF    3.502           2.927           6.245        
+         ITF    7.257            .3131           .2108       
+          TR   70.000000E-12   90.000000E-09   55.000000E-09 
+          KF    0               0               0            
+          AF    1               1               1            
+          CN    2.42            2.42            2.2          
+           D     .87             .87             .52         
+
+
+**** 01/07/24 23:07:01 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ C:\Users\Admin\Desktop\gagiu_p1\p1\gagiu-pspicefiles\schematic1\tran.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N246870)   -9.3019                   (N246912)   10.0000                       
+
+(N246956)   -8.6039                   (N246988)     .7192                       
+
+(N247016)     .0513                   (N247020)    -.6729                       
+
+(N247084)  -10.0000                   (N247836)    -.6642                       
+
+(N248080)    -.0152                   (N248142)    9.2348                       
+
+(N248234)   -9.3161                   (N248456)    8.6489                       
+
+(N248460)    9.3425                   (N248466)    9.3414                       
+
+(N248586)   -9.3500                   (N248674)    -.0151                       
+
+(N248770)     .0225                   (N251697)     .0225                       
+
+(N251707)     .0225                   (N251820)-1.037E-09                       
+
+(N257556)-133.8E-12                   (N257943)-234.1E-12                       
+
+(N260188)-2.073E-09                   (N260206)     .0225                       
+
+(N260228)     .0225                   (N260346)-200.6E-12                       
+
+(N292439)-2.541E-09                   (N327219)-66.88E-12                       
+
+(N327365)-100.3E-12                   (N327496)-117.0E-12                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V2        -7.367E-02
+    V_V1        -7.366E-02
+
+    TOTAL POWER DISSIPATION   1.47E+00  WATTS
+
+
+          JOB ABORTED
+
+**** 01/07/24 23:07:01 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ C:\Users\Admin\Desktop\gagiu_p1\p1\gagiu-pspicefiles\schematic1\tran.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        1.75
+
